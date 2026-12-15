@@ -11,18 +11,22 @@ Application web exposant une API HTTP CRUD, écrite en Java avec [Javalin](https
 
 La description complète de chaque endpoint (méthode, chemin, paramètres, codes de statut, exemples JSON) se trouve dans [docs/api.md](docs/api.md).
 
-| Méthode  | Chemin          | Description            |
-|----------|-----------------|------------------------|
-| `GET`    | `/authors`      | Lister les auteurs     |
-| `GET`    | `/authors/{id}` | Obtenir un auteur      |
-| `POST`   | `/authors`      | Créer un auteur        |
-| `PUT`    | `/authors/{id}` | Modifier un auteur     |
-| `DELETE` | `/authors/{id}` | Supprimer un auteur    |
-| `GET`    | `/books`        | Lister les livres      |
-| `GET`    | `/books/{id}`   | Obtenir un livre       |
-| `POST`   | `/books`        | Créer un livre         |
-| `PUT`    | `/books/{id}`   | Modifier un livre      |
-| `DELETE` | `/books/{id}`   | Supprimer un livre     |
+| Méthode  | Chemin          | Description                 |
+|----------|-----------------|-----------------------------|
+| `GET`    | `/authors`      | Lister les auteurs          |
+| `GET`    | `/authors/{id}` | Obtenir un auteur           |
+| `POST`   | `/authors`      | Créer un auteur             |
+| `PUT`    | `/authors/{id}` | Modifier un auteur          |
+| `DELETE` | `/authors/{id}` | Supprimer un auteur         |
+| `DELETE` | `/books/all`    | Supprimer tous les auteurs  |
+| `GET`    | `/books`        | Lister les livres           |
+| `GET`    | `/books/{id}`   | Obtenir un livre            |
+| `POST`   | `/books`        | Créer un livre              |
+| `PUT`    | `/books/{id}`   | Modifier un livre           |
+| `DELETE` | `/books/{id}`   | Supprimer un livre          |
+| `DELETE` | `/books/all`    | Supprimer tous les livres   |
+| `DELETE` | `/all`          | Supprimer tout le catalogue |
+
 
 ## Prérequis
 
