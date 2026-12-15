@@ -2,7 +2,27 @@
 
 Application web exposant une API HTTP CRUD, écrite en Java avec [Javalin](https://javalin.io/).
 
-> Le sujet et la spécification de l'API seront complétés dans les prochaines étapes.
+**BiblioShop** est un logiciel de gestion de librairie (catalogue, prix et stock) avec deux ressources :
+
+- `/authors` : les auteurs (prénom + nom unique) ;
+- `/books` : les livres du catalogue (ISBN unique), avec prix et stock, chacun lié à son auteur (`authorId` → auteur).
+
+## Spécification de l'API
+
+La description complète de chaque endpoint (méthode, chemin, paramètres, codes de statut, exemples JSON) se trouve dans [docs/api.md](docs/api.md).
+
+| Méthode  | Chemin          | Description            |
+|----------|-----------------|------------------------|
+| `GET`    | `/authors`      | Lister les auteurs     |
+| `GET`    | `/authors/{id}` | Obtenir un auteur      |
+| `POST`   | `/authors`      | Créer un auteur        |
+| `PUT`    | `/authors/{id}` | Modifier un auteur     |
+| `DELETE` | `/authors/{id}` | Supprimer un auteur    |
+| `GET`    | `/books`        | Lister les livres      |
+| `GET`    | `/books/{id}`   | Obtenir un livre       |
+| `POST`   | `/books`        | Créer un livre         |
+| `PUT`    | `/books/{id}`   | Modifier un livre      |
+| `DELETE` | `/books/{id}`   | Supprimer un livre     |
 
 ## Prérequis
 
